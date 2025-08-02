@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Result:</h2>
+    <p id="output"></p>
+
+    <h2>Expression Result</h2>
+    <pre id="demo"></pre>
+
+    <h2 id="greeting"></h2>
+
+    <h2>Multiplication Table</h2>
+    <pre id="table"></pre>
+
+
+    <h2>Subject Marks Entry</h2>
+    <pre id="marks"></pre>
+
+
+    <h2>Student Result Sheet</h2>
+    <div id="result"></div>
+    <script>
+        // 1
+        // let a = 10;
+        // let result = "";
+
+        // result += "The value of a is: " + a + "<br><br>";
+
+        // result += "The value of ++a is: " + (++a) + "<br>";
+        // result += "Now the value of a is: " + a + "<br><br>";
+
+        // result += "The value of a++ is: " + (a++) + "<br>";
+        // result += "Now the value of a is: " + a + "<br><br>";
+
+        // result += "The value of --a is: " + (--a) + "<br>";
+        // result += "Now the value of a is: " + a + "<br><br>";
+
+        // result += "The value of a-- is: " + (a--) + "<br>";
+        // result += "Now the value of a is: " + a + "<br>";
+
+        // document.getElementById("output").innerHTML = result;
+
+
+
+        // 2
+        // var a = 2, b = 1;
+        // var result = --a - --b + ++b + b--;
+
+       
+        // document.getElementById("demo").innerHTML =
+        //     "a is: " + a + "<br>" +
+        //     "b is: " + b + "<br>" +
+        //     "result is: " + result;
+
+            //  3
+        //     var userName = prompt("What is your name?");
+
+        // document.getElementById("greeting").innerHTML = "Hello, " + userName + "! Welcome to the website.";
+
+    //    5
+    // var input = prompt("Enter a number to display its multiplication table:", "5");
+
+        
+    //     var number = input ? parseInt(input) : 5;
+
+        
+    //     let tableText = "Multiplication Table of " + number + ":\n\n";
+    //     for (let i = 1; i <= 10; i++) {
+    //         tableText += number + " x " + i + " = " + (number * i) + "\n";
+    //     }
+
+        
+    //     document.getElementById("table").textContent = tableText;
+
+
+    // 6
+     
+        var subject1 = prompt("Enter name of first subject:");
+        var subject2 = prompt("Enter name of second subject:");
+        var subject3 = prompt("Enter name of third subject:");
+
+        
+        var totalMarksPerSubject = 100;
+
+        
+        var marks1 = parseFloat(prompt("Enter obtained marks for " + subject1 + ":"));
+        var marks2 = parseFloat(prompt("Enter obtained marks for " + subject2 + ":"));
+        var marks3 = parseFloat(prompt("Enter obtained marks for " + subject3 + ":"));
+
+        
+        var totalMarks = totalMarksPerSubject * 3;
+        var totalObtained = marks1 + marks2 + marks3;
+        var overallPercentage = (totalObtained / totalMarks) * 100;
+
+        
+        var html = `
+            <table>
+                <tr>
+                    <th>Subject</th>
+                    <th>Total Marks</th>
+                    <th>Obtained Marks</th>
+                    <th>Percentage</th>
+                </tr>
+                <tr>
+                    <td>${subject1}</td>
+                    <td>${totalMarksPerSubject}</td>
+                    <td>${marks1}</td>
+                    <td>${((marks1 / totalMarksPerSubject) * 100).toFixed(0)}%</td>
+                </tr>
+                <tr>
+                    <td>${subject2}</td>
+                    <td>${totalMarksPerSubject}</td>
+                    <td>${marks2}</td>
+                    <td>${((marks2 / totalMarksPerSubject) * 100).toFixed(0)}%</td>
+                </tr>
+                <tr>
+                    <td>${subject3}</td>
+                    <td>${totalMarksPerSubject}</td>
+                    <td>${marks3}</td>
+                    <td>${((marks3 / totalMarksPerSubject) * 100).toFixed(0)}%</td>
+                </tr>
+                <tr>
+                    <th>Total</th>
+                    <th>${totalMarks}</th>
+                    <th>${totalObtained}</th>
+                    <th>${overallPercentage.toFixed(0)}%</th>
+                </tr>
+            </table>
+        `;
+
+        document.getElementById("result").innerHTML = html;
+    </script>
+</body>
+</html>

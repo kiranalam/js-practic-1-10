@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // 1
+        let age = "I am 20 years old";
+        alert (age);
+        // 2
+          let visitCount = localStorage.getItem('visitCount');
+    if (visitCount) {
+      visitCount = parseInt(visitCount) + 1;
+    } else {
+      visitCount = 1;
+    }
+    localStorage.setItem('visitCount', visitCount);
+    alert("You have visited this site " + visitCount + " times");
+    // 3
+    let birthYear = 2005;
+document.write("My birth year is " + birthYear + "<br>");
+document.write("Data type of my declared variable is " + typeof birthYear);
+    //  4
+     var visitorName = "John Doe";
+    var productTitle = "T-shirt";
+    var quantity = 5;
+
+    
+    document.write("<strong>" + visitorName + "</strong> ordered <strong>" + quantity + " " + productTitle + "(s)</strong> on XYZ Clothing store");
+
+    </script>
+</body>
+</html>
